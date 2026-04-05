@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: event-driven-app
+server:
+  port: 8089
